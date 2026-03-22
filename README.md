@@ -19,4 +19,4 @@ now building AI-native security systems and LLM Agent engineering.
 ---
 
 Blog / 博客: [donge.org](https://donge.org)  
-Resume / 简历: [EN](https://donge.org/resume/resume_en.html) · [中文](https://donge.org/resume/resume_cn.html)
+Resume / 简历: [EN](https://donge.org/resume/) · [中文](https://donge.org/resume/index_cn.html)
